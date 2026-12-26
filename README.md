@@ -16,8 +16,8 @@ Python, Flask, JavaScript, Chart.js
 
 ## How to Run
 ```bash
-git clone https://github.com/muhammadsuleman23/log-timeline.git
-cd log-timeline
+git clone https://github.com/muhammadsuleman23/linux-log-timeline.git
+cd linux-log-timeline
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
